@@ -44,7 +44,7 @@ irm https://raw.githubusercontent.com/lord007tn/sdm-clickhouse/main/install.ps1 
 ### Prerequisites
 
 - Node.js 20 or newer
-- pnpm 10 or newer
+- pnpm 12.26.0 or newer
 - Rust toolchain from [rustup](https://rustup.rs/)
 - Platform build tooling required by [Tauri v2](https://tauri.app/start/prerequisites/)
 
