@@ -4,7 +4,7 @@ Thanks for helping improve SDM ClickHouse. The best contributions are focused, r
 
 ## Local setup
 
-1. Install prerequisites: Node.js 20+, pnpm 10+, Rust toolchain, and the platform build tooling required by Tauri.
+1. Install prerequisites: Node.js 20+, pnpm 12.26.0+, Rust toolchain, and the platform build tooling required by Tauri.
 2. Install dependencies: `pnpm install`.
 3. Run desktop app: `pnpm tauri dev`.
 
